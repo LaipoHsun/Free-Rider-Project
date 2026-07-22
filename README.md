@@ -1,3 +1,5 @@
+## README part of written by AI, analysis of the result and the interpretation can be checked in the pdf
+
 # Free Rider Behavior in Group Working
 
 A small-scale behavioral / experimental economics study on **free riding and social loafing** in group work, testing whether different group scoring rules (**Best-Shot** vs. **Weakest-Link**) change how much effort people exert in a **real-effort task**.
