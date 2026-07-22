@@ -1,3 +1,5 @@
+## README part of written by AI, analysis of the result and the interpretation can be checked in the pdf
+
 # Free Rider Behavior in Group Working
 
 This repository contains the full data pipeline and analysis notebook for a behavioral/experimental economics study on free‑riding in group settings. It starts from raw Qualtrics exports, produces payout-ready bonus lists, and reproduces the statistical analysis reported in the PDF.
