@@ -13,22 +13,31 @@
 
 ```text
 .
-├─ Free_Rider_Behavior_in_Group_Working.pdf
+├─ Free_Rider_Behavior_in_Group_Working.pdf  # 五頁研究報告（方法、結果、限制與結論）
+├─ README.md                                 # 英文說明
+├─ README_zh.md                              # 中文說明（本檔）
 ├─ analysis/
-│  ├─ Free_rider_analysis.ipynb
-│  └─ figures/
+│  ├─ Free_rider_analysis.ipynb              # 統計分析主程式
+│  └─ figures/                               # 分析 Notebook 產生的圖
 ├─ input/
-│  ├─ after_cleaning_with_bonus.csv
-│  ├─ bonus.txt
-│  ├─ 20_manual.txt
-│  └─ pipeline_stats.json
+│  ├─ after_cleaning_with_bonus.csv          # 清理、分組並計算獎金後的分析主檔
+│  ├─ bonus.txt                              # 目前 Pipeline 產生的付款名單
+│  ├─ pipeline_stats.json                    # 目前 Pipeline 的筆數、組數與獎金摘要
+│  ├─ 20_manual.txt                          # 舊的人工處理付款名單（目前設定不會重建）
+│  ├─ length_mismatch.txt                    # 舊的 ID 長度異常名單
+│  └─ other.txt                              # 舊的其他／替代付款名單
 ├─ preparation/
-│  └─ grouping_pipeline_final.ipynb
+│  └─ grouping_pipeline_final.ipynb          # 原始資料清理、Min/Max 分組與獎金計算
 └─ raw_data/
-   ├─ <qualtrics_export_1>.csv
-   ├─ <qualtrics_export_2>.csv
-   └─ pilot_result.csv
+   ├─ Time-Skip-Test_..._notfinished.csv     # 較早、未完成的 Qualtrics 匯出
+   ├─ Time-Skip-Test_....csv                 # 主要 Qualtrics 匯出
+   └─ pilot_result.csv                       # Pilot 參與者 ID，用於 Pilot/正式樣本分流
 ```
+
+`raw_data/*.csv` 與 `input/after_cleaning_with_bonus.csv` 受 `.gitignore` 的
+`*.csv` 規則保護，不會被 Git 追蹤。`20_manual.txt`、`length_mismatch.txt`、
+`other.txt` 是歷史付款紀錄，不是目前標準 Pipeline 的重複程式碼；刪除前應先確認
+會計或付款核對已不再需要。
 
 ## 資料流程
 
